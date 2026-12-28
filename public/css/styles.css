@@ -39,6 +39,14 @@ body {
   background: var(--cream);
 }
 
+section,
+main,
+header,
+footer,
+nav {
+  max-width: 100%;
+}
+
 h1,
 h2,
 h3,
@@ -74,7 +82,9 @@ img {
   max-width: 100%;
 }
 
-.container {
+
+
+.container{
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
@@ -109,7 +119,7 @@ img {
   margin-bottom: 48px;
 }
 
-.btn {
+.btn,.btn-main {
   display: inline-block;
   padding: 14px 26px;
   border-radius: 999px;
@@ -171,7 +181,8 @@ img {
   background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--ink) 50%, var(--ink) 100%);
 }
 
-.nav-links {
+.nav-links,
+.nav-links--home {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -179,6 +190,16 @@ img {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+.nav-links--home a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links--home a:hover,
+.nav-links--home a[aria-current='page'] {
+  color: var(--orange-dark);
 }
 
 .nav-links a {
@@ -195,6 +216,7 @@ img {
   background: var(--ink);
   border-bottom-color: rgba(255, 255, 255, 0.12);
 }
+
 
 .site-header--home .logo,
 .site-header--home .nav-links a {
@@ -244,6 +266,8 @@ img {
   color: var(--white);
   padding: 56px 0 88px;
 }
+
+
 
 .hero-inner {
   display: flex;
@@ -755,6 +779,17 @@ img {
   padding-top: 24px;
 }
 
+@media(max-width: 930px) {
+  .hero-media {
+    width: 400px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+  }
+
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -763,6 +798,19 @@ img {
   h2 {
     font-size: 30px;
   }
+        .playbook-grid {
+          display: flex;
+          flex-wrap: wrap;
+        }
+    
+        .card {
+          width: calc(100/3);
+        }
+
+        .hero-inner{
+          display: flex;
+          flex-direction: column-reverse;
+        }
 
   .section {
     padding: 64px 0;
@@ -792,6 +840,18 @@ img {
   }
 }
 
+@media(max-width: 675px) {
+
+  .playbook-grid {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: calc(100/3);
+  }
+}
+
 @media (max-width: 480px) {
   h1 {
     font-size: 34px;
@@ -807,5 +867,42 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+  .hero-media{
+    width: 300px;
+  }
+}
+
+@media(max-width:380px) {
+  .container-home--nav {
+    position: relative;
+  }
+
+  .nav-link--btn {
+    position: absolute;
+    left: 20px;
+    bottom: 10px;
+    display: flex;
+    text-align: center;
+  }
+}
+
+@media(max-width:315px){
+  .hero-media{
+    width: 200px;
+  }
+  .nav-link--btn{
+    display: flex;
+    text-align: center;
+  bottom: 2px;
+  height: 30px;
+  width: 120px;
+  }
+  .btn-nav{
+    font-size: 8px;
+  }
+
+  .nav-links--home{
+    font-size: 8px;
   }
 }
