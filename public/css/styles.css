@@ -837,17 +837,6 @@ img {
   }
 }
 
-@media(max-width: 675px) {
-
-  .playbook-grid {
-    display: flex;
-    flex-wrap: wrap;
-  }
-
-  .card {
-    width: calc(100/3);
-  }
-}
 
 @media (max-width: 480px) {
   h1 {
